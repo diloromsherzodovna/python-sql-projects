@@ -9,6 +9,7 @@ Ushbu repozitoriyada **Python** va **SQL** birgalikda ishlatilgan loyihalar to�
 - **matplotlib** va **seaborn** orqali natijalarni vizualizatsiya qilish
 
 ## 📁 Repozitoriya tuzilishi
+
 sql-python-projects/
 ├── .gitignore
 ├── README.md
