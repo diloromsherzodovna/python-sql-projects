@@ -10,16 +10,20 @@ Ushbu repozitoriyada **Python** va **SQL** birgalikda ishlatilgan loyihalar to�
 
 ## 📁 Repozitoriya tuzilishi
 
-sql-python-projects/
-├── .gitignore
-├── README.md
-├── requirements.txt
-├── airbnb_nyc/ # 1-loyiha
-│ ├── data/
-│ │ └── AB_NYC_2019.csv
-│ ├── airbnb_cleaning.ipynb
-│ ├── queries.sql
-│ └── output/
-│ ├── airbnb_cleaned.db
-│ └── cleaned_AB_NYC_2019.csv
-└── (keyingi loyihalar)
+python-sql-projects/
+│
+├── .gitattributes                
+├── README.md                      
+│
+├── airbnb_nyc/                   
+│   ├── ma'lumotlar/               
+│   ├── chiqish/                   
+│   ├── README.md                  
+│   ├── airbnb_cleaning.ipynb      
+│   └── so'rovlar.sql              
+│
+└── online-retail-analysis/        
+    ├── data/                      
+    ├── notebook/                  
+    ├── README.md                  
+    └── requirements.txt           
