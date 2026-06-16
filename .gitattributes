@@ -1,2 +1,17 @@
 # Auto detect text files and perform LF normalization
-* text=auto
+
+# Jupyter notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints*
+
+# Python
+__pycache__/
+*.pyc
+
+# OS fayllari
+.DS_Store
+Thumbs.db
+
+# Natijaviy fayllar (tozalangan CSV va SQLite DB)
+output/*.csv
+*.db
