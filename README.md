@@ -11,6 +11,7 @@ Ushbu repozitoriyada **Python** va **SQL** birgalikda ishlatilgan loyihalar to�
 ## 📁 Repozitoriya tuzilishi
 
 python-sql-projects/
+
 │
 ├── .gitattributes                
 ├── README.md                      
