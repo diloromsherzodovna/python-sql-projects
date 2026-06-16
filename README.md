@@ -23,7 +23,7 @@ python-sql-projects/
 │   └── so'rovlar.sql              
 │
 └── online-retail-analysis/        
-    ├── data/                      
-    ├── notebook/                  
-    ├── README.md                  
-    └── requirements.txt           
+     ├── data/                      
+     ├── notebook/                  
+     ├── README.md                  
+     └── requirements.txt           
