@@ -10,16 +10,47 @@ Ushbu repozitoriyada **Python** va **SQL** birgalikda ishlatilgan loyihalar to�
 
 ## 📁 Repozitoriya tuzilishi
 
-sql-python-projects/
-├── .gitignore
-├── README.md
-├── requirements.txt
-├── airbnb_nyc/ # 1-loyiha
-│ ├── data/
-│ │ └── AB_NYC_2019.csv
-│ ├── airbnb_cleaning.ipynb
-│ ├── queries.sql
-│ └── output/
-│ ├── airbnb_cleaned.db
-│ └── cleaned_AB_NYC_2019.csv
-└── (keyingi loyihalar)
+python-sql-projects/
+│
+├── .gitattributes                
+├── README.md                      
+│
+├── airbnb_nyc/                   
+│   ├── ma'lumotlar/               
+│   ├── chiqish/                   
+│   ├── README.md                  
+│   ├── airbnb_cleaning.ipynb      
+│   └── so'rovlar.sql              
+│
+└── online-retail-analysis/        
+     ├── data/                      
+     ├── notebook/                  
+     ├── README.md                  
+     └── requirements.txt           
+
+
+## 🏠 Loyihalar
+
+### 1. Airbnb NYC
+- **Maqsad**: Airbnb NYC 2019 ma'lumotlarini tozalash va SQL yordamida tahlil qilish.
+- **Dataset**: [AB_NYC_2019.csv](https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data)
+- **Fayllar**:
+  - `airbnb_cleaning.ipynb` – tozalash va tahlil notebooki
+  - `so'rovlar.sql` – SQL so‘rovlar
+  - `ma'lumotlar/` – asl ma'lumotlar
+  - `chiqish/` – tozalangan natijalar
+
+### 2. Online Retail Analysis
+- **Maqsad**: Online Retail II datasetini tozalash va sotuv tahlilini o‘tkazish.
+- **Dataset**: [Online Retail II](https://archive.ics.uci.edu/ml/datasets/Online+Retail+II)
+- **Fayllar**:
+  - `notebook/online_retail_cleaning.ipynb` – to‘liq tahlil notebooki
+  - `data/` – asl ma'lumotlar
+  - `requirements.txt` – kerakli kutubxonalar
+
+## 🛠️ O‘rnatish va ishga tushirish
+
+1. Repozitoriyani klonlash:
+   ```bash
+   git clone https://github.com/diloromsherzodovna/python-sql-projects.git
+   cd python-sql-projects
